@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-palette="abismo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquarius · Lencería</title>
+<meta name="description" content="Maqueta navegable de la tienda online de Aquarius, con datos de ejemplo.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 15'%3E%3Cg fill='none' stroke='%23FF6FA3' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M2 5.5q3.75-5 7.5 0t7.5 0t7.5 0t7.5 0'/%3E%3Cpath d='M2 12.5q3.75-5 7.5 0t7.5 0t7.5 0t7.5 0'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="demo" role="toolbar" aria-label="Controles de la presentación">
+  <div class="grp"><div class="seg"><button data-a="side" data-v="store" aria-pressed="true">Tienda (clientas)</button><button data-a="side" data-v="admin" aria-pressed="false">Panel de Abril</button></div></div>
+  <div class="grp"><span class="lbl">Paleta</span>
+    <button class="sw" style="--c:conic-gradient(#120F2B 0 50%,#FF6FA3 0 75%,#6EE7D8 0)" data-a="pal" data-v="abismo" title="Abismo" aria-label="Paleta Abismo"></button>
+    <button class="sw" style="--c:conic-gradient(#F2EEFB 0 50%,#D62F6B 0 75%,#139E8F 0)" data-a="pal" data-v="nacar" title="Nácar" aria-label="Paleta Nácar"></button>
+    <button class="sw" style="--c:conic-gradient(#0D3A40 0 50%,#FFAE85 0 75%,#E6C9FF 0)" data-a="pal" data-v="laguna" title="Laguna" aria-label="Paleta Laguna"></button>
+  </div>
+  <div class="grp"><span class="lbl">Estilo</span><div class="seg"><button data-a="style" data-v="expresivo" aria-pressed="true">Expresivo</button><button data-a="style" data-v="simple" aria-pressed="false">Simple</button></div></div>
+  <div class="grp"><button class="ghost" id="bPhone" data-a="phone" aria-pressed="false">Vista celular</button><button class="ghost" id="bNotes" data-a="notes" aria-pressed="false">Notas</button></div>
+  <div class="spacer"></div>
+  <button class="ghost" data-a="hidebar" title="Alt+H la vuelve a mostrar">Ocultar barra</button>
+</div>
+<button class="demo-tab" data-a="showbar">Mostrar controles</button>
+<div class="viewport"><div class="frame">
+  <div class="urlbar"><div class="dots"><i></i><i></i><i></i></div><div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span id="addr">aquarius.com.ar</span></div><div style="width:46px"></div></div>
+  <div class="scroller" id="scroller"></div>
+  <div id="overlays"></div>
+</div></div>
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
