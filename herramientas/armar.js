@@ -1,5 +1,5 @@
 /* Versión de los archivos: subirla obliga al navegador a bajar los cambios. */
-const V = '3';
+const V = '4';
 /* Genera el index.html de cada demo a partir de demos.js. Uso: node herramientas/armar.js */
 const fs = require('fs'), path = require('path');
 const raiz = path.join(__dirname, '..');
