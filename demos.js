@@ -2,7 +2,7 @@
 (typeof window === 'undefined' ? globalThis : window).DEMOS = [
   { s: 'mayorista-frutas', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Mayorista de frutas y verduras', e: 'Frutos del Zorzal', t: 'Lista de precios del día, pedidos por kilo o bulto y la compra de mañana ya sumada.' },
   { s: 'verduleria-sucursales', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Verdulería con varias sucursales', e: 'Doña Remolacha', t: 'Un solo catálogo: el cliente elige el local y el pedido llega al WhatsApp que corresponde.' },
-  { s: 'verduleria-barrio', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Verdulería de barrio con reparto', e: 'La Acelga Loca', t: 'Precios del día, bolsones armados y reparto por zona.' },
+  { s: 'verduleria-barrio', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Verdulería de barrio con reparto', e: 'Verdulería La Acelga', t: 'Precios del día, bolsones armados y reparto por zona.' },
   { s: 'mayorista-ferretero', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Distribuidora para ferreterías', e: 'Remache Distribuidora', t: 'Búsqueda por código, listas de precios por cliente y pedidos pegados desde Excel.' },
   { s: 'ferreteria-pintureria', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Ferretería y pinturería', e: 'La Brocha Gorda', t: 'Calculadora de pintura que arma el pedido con las latas más convenientes.' },
   { s: 'ferreteria-barrio', m: 'catalogo', g: 'Catálogos y pedidos', n: 'Ferretería de barrio', e: 'El Tarugo', t: 'El cliente cuenta qué se rompió y recibe la lista de materiales.' },
