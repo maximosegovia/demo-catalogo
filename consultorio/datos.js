@@ -9,5 +9,5 @@ window.NEGOCIO = {
   servicios: [{ id: 'clinica', n: 'Clínica médica', desc: 'Consulta de 20 minutos.', min: 20, rec: ['sosa', 'ferro'], txt: '20 minutos' }, { id: 'control', n: 'Control anual', desc: 'Consulta larga, con estudios previos.', min: 40, rec: ['sosa'], txt: '40 minutos' }, { id: 'nutri', n: 'Nutrición', desc: 'Primera vez o seguimiento.', min: 40, rec: ['ibarra'], txt: '40 minutos' }, { id: 'derma', n: 'Dermatología', desc: 'Consulta general.', min: 20, rec: ['conde'], txt: '20 minutos' }],
   info: [['Recetas', 'Se piden en la consulta o en recepción, de lunes a viernes de 9 a 17.'], ['Si no podés venir', 'Cancelá con tu código. El lugar se lo damos a alguien de la lista de espera.'], ['Urgencias', 'No atendemos urgencias. Ante una emergencia llamá al 107 o andá a la guardia más cercana.']],
   gente: [{ n: 'Rosa M.', os: 'Cobertura A (ejemplo)' }, { n: 'Alberto C.', os: 'Particular' }, { n: 'Julieta P.', os: 'Cobertura B (ejemplo)' }, { n: 'Omar D.', os: 'Cobertura A (ejemplo)' }, { n: 'Cecilia R.', os: 'Cobertura C (ejemplo)' }, { n: 'Tobías L.', os: 'Particular' }, { n: 'Inés G.', os: 'Cobertura B (ejemplo)' }],
-  datos: ['Calle Inventada 330', 'Recepción de 8.30 a 18'],
+  datos: ['Moreno 330', 'Recepción de 8.30 a 18'],
 };

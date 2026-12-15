@@ -1,7 +1,6 @@
 window.NEGOCIO = {
   nombre: 'Frutos del Zorzal', bajada: 'Frutas y verduras para gastronomía', mayorista: true, disposicion: 'lista', semilla: 11, primerPedido: 4180,
-  vidriera: [['tomate'], ['lechuga'], ['cebolla'], ['citrico', '#e8cf34'], ['berenjena'], ['palta'], ['zanahoria'], ['frutilla'], ['morron'], ['papa'], ['atado'], ['banana', '#e9a81f']],
-  titular: 'La lista de hoy, lista para pedir', texto: 'Marcá lo que necesita tu cocina hasta las 20 y mañana temprano lo tenés en la puerta. Podés pedir por unidad, por kilo o por bulto.',
+  titular: 'Lista de precios y pedidos', texto: 'Los pedidos recibidos hasta las 20 h se entregan a la mañana siguiente. Venta por unidad, por kilo o por bulto.',
   listas: [{ id: 'resto', n: 'Restaurantes y bares' }, { id: 'hotel', n: 'Hoteles (5% menos)', desc: 5 }, { id: 'cadena', n: 'Cadenas (8% menos)', desc: 8 }],
   pedido: {
     entregas: [{ id: 'reparto', n: 'Reparto a tu local', direccion: true }, { id: 'retiro', n: 'Retiro en el depósito' }],
@@ -44,9 +43,9 @@ window.NEGOCIO = {
     ['huevos', 'Huevos color', 'Otros', 'huevos', '', [['maple de 30', 8900], ['cajón de 12 maples', 99000]]],
   ],
   clientes: [
-    { n: 'Bodegón El Trinquete', dir: 'Calle Ficticia 120', lista: 'resto', nota: 'Entrar por el portón de atrás' }, { n: 'Parrilla La Brújula', dir: 'Av. Inventada 2450', lista: 'resto' },
-    { n: 'Hotel Faro Verde', dir: 'Costanera Imaginaria 10', lista: 'hotel' }, { n: 'Pizzería Doble Muzza', dir: 'Calle Ejemplo 733', lista: 'resto' },
-    { n: 'Sushi Marea', dir: 'Calle Muestra 58', lista: 'resto', nota: 'Paltas en su punto para mañana' }, { n: 'Café Mirasol', dir: 'Calle Prueba 901', lista: 'cadena' },
-    { n: 'Bodegón El Trinquete', dir: 'Calle Ficticia 120', lista: 'resto' }, { n: 'Hotel Faro Verde', dir: 'Costanera Imaginaria 10', lista: 'hotel' }, { n: 'Parrilla La Brújula', dir: 'Av. Inventada 2450', lista: 'resto' },
+    { n: 'Bodegón El Trinquete', dir: 'Belgrano 120', lista: 'resto', nota: 'Entrar por el portón de atrás' }, { n: 'Parrilla La Brújula', dir: 'Av. Independencia 2450', lista: 'resto' },
+    { n: 'Hotel Faro Verde', dir: 'Av. Costanera 10', lista: 'hotel' }, { n: 'Pizzería Doble Muzza', dir: 'San Martín 733', lista: 'resto' },
+    { n: 'Sushi Marea', dir: 'Rivadavia 58', lista: 'resto', nota: 'Paltas en su punto para mañana' }, { n: 'Café Mirasol', dir: 'Gascón 901', lista: 'cadena' },
+    { n: 'Bodegón El Trinquete', dir: 'Belgrano 120', lista: 'resto' }, { n: 'Hotel Faro Verde', dir: 'Av. Costanera 10', lista: 'hotel' }, { n: 'Parrilla La Brújula', dir: 'Av. Independencia 2450', lista: 'resto' },
   ],
 };

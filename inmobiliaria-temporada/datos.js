@@ -12,5 +12,5 @@ window.NEGOCIO = {
     { id: 'norte3', n: 'Tres ambientes Brisas', zona: 'Norte', amb: 3, cap: 5, precio: 95000, xy: [360, 42], desc: 'Frente al mar, con balcón corrido y cochera cubierta.', tiene: ['Vista al mar', 'Cochera', 'Wifi', 'Ascensor'], plano: { camas: ['doble', 'simple', 'simple'], cocina: true, balcon: true, sillon: true } },
     { id: 'norte4', n: 'Casa Los Pinos', zona: 'Norte', amb: 4, cap: 7, precio: 128000, masc: true, xy: [110, 60], desc: 'Casa con parque arbolado en zona tranquila.', tiene: ['Parque', 'Parrilla', 'Cochera', 'Acepta mascotas'], plano: { camas: ['doble', 'simple', 'cucheta'], cocina: true, sillon: true, mesa: true } },
   ],
-  datos: ['Calle Muestra 450', 'Temporada: todos los días de 9 a 20'],
+  datos: ['Rivadavia 450', 'Temporada: todos los días de 9 a 20'],
 };

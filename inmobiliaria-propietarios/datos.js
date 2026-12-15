@@ -10,5 +10,5 @@ window.NEGOCIO = {
     { id: 'c1', n: 'Piso Arrecife', duenio: 'Hermanos Vega', zona: 'Costa', amb: 3, cap: 6, precio: 99000, xy: [400, 60], desc: 'Piso amplio, con cochera y baulera para las cosas de playa.', tiene: ['Cochera', 'Ascensor', 'Wifi', 'Lavarropas'], plano: { camas: ['doble', 'simple', 'simple'], cocina: true, balcon: true, sillon: true } },
     { id: 'c2', n: 'Dúplex Los Teros', duenio: 'Hermanos Vega', zona: 'Bosque', amb: 3, cap: 5, precio: 82000, masc: true, xy: [190, 285], desc: 'Dos plantas y un patio con parrilla.', tiene: ['Parrilla', 'Patio', 'Acepta mascotas'], plano: { camas: ['doble', 'cucheta'], cocina: true, mesa: true } },
   ],
-  datos: ['Calle Prueba 615', 'Lunes a sábado de 9 a 18'],
+  datos: ['Gascón 615', 'Lunes a sábado de 9 a 18'],
 };

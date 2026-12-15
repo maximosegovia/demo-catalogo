@@ -1,9 +1,8 @@
 window.NEGOCIO = {
   nombre: 'El Tarugo', bajada: 'Ferretería de barrio', disposicion: 'mostrador', semilla: 57, primerPedido: 315, extrasAntes: true, buscar: 'Buscar: tornillo, cuerito, foco…',
-  vidriera: [['canilla'], ['martillo'], ['foco'], ['tarugo'], ['candado'], ['llave'], ['destornillador'], ['cinta']],
-  titular: 'Contanos qué se rompió', texto: 'Elegí el arreglo y te preparamos todo lo que lleva. Si ya sabés qué necesitás, buscalo directo en el mostrador.',
+  titular: 'Catálogo y pedidos', texto: 'Busque el producto que necesita o elija un arreglo y le preparamos todos los materiales.',
   pedido: { entregas: [{ id: 'retiro', n: 'Lo paso a buscar' }, { id: 'moto', n: 'Envío en moto', costo: 3000, direccion: true }], franjas: ['Dentro de una hora', 'Hoy antes de cerrar', 'Mañana a la mañana'], pagos: ['Efectivo', 'Transferencia', 'Tarjeta en el local'], ejemploNota: 'La canilla es de las viejas, de bronce' },
-  datos: ['Lunes a viernes de 8.30 a 13 y de 16 a 20', 'Sábados de 9 a 13', 'Av. Inventada 1180'],
+  datos: ['Lunes a viernes de 8.30 a 13 y de 16 a 20', 'Sábados de 9 a 13', 'Av. Independencia 1180'],
   extras: { tituloTareas: '¿Qué tenés que arreglar?', textoTareas: 'Cada arreglo trae las cantidades para hacerlo una vez. Después podés sacar lo que ya tengas en casa.', tareas: [
     { n: 'La canilla gotea', texto: 'Cambiar el cuerito lleva diez minutos. Cerrá antes la llave de paso.', items: [['cuerito', 2], ['teflon', 1], ['llavefr', 1]] }, { n: 'Colgar una repisa', texto: 'Para pared de ladrillo, hasta 15 kilos.', items: [['mensula', 2], ['tarugo8', 1], ['mecha8', 1]] },
     { n: 'La puerta roza', texto: 'Lijar el canto y ajustar las bisagras.', items: [['lija', 2], ['tornillo', 1], ['destor', 1]] }, { n: 'El inodoro pierde', texto: 'Cambiar el flotante del depósito.', items: [['flotante', 1], ['flexible', 1], ['teflon', 1]] },
@@ -16,5 +15,5 @@ window.NEGOCIO = {
     ['martillo', 'Martillo carpintero', 'Herramientas', 'martillo', '', [['la unidad', 19800]]], ['destor', 'Destornillador doble punta', 'Herramientas', 'destornillador', '', [['la unidad', 6800]]], ['llavefr', 'Llave francesa 8"', 'Herramientas', 'llave', '#8c949c', [['la unidad', 17900]]], ['mecha8', 'Mecha de widia de 8', 'Herramientas', 'tornillo', '', [['la unidad', 3600]]], ['lija', 'Lija para madera', 'Herramientas', 'paquete', '#a4703c', [['la hoja', 700]]],
     ['burlete', 'Burlete autoadhesivo', 'Casa', 'cinta', '#7a5b3a', [['rollo de 5 m', 5400]]], ['silicona', 'Sellador transparente', 'Casa', 'botella', '#cfd6da', [['cartucho', 8700]]], ['candado', 'Candado de 30 mm', 'Casa', 'candado', '', [['la unidad', 9600]]], ['manguera', 'Manguera de riego', 'Casa', 'manguera', '', [['el metro', 2400, 1]]], ['guantes', 'Guantes moteados', 'Casa', 'guante', '', [['el par', 2300]]],
   ],
-  clientes: [{ n: 'Beatriz', dir: 'Calle Ejemplo 1100', nota: 'No sé si es de 1/2 o 3/4' }, { n: 'Encargado del 1140', dir: 'Av. Inventada 1140' }, { n: 'Tomás', dir: 'Calle Prueba 99' }, { n: 'Mirta', dir: 'Calle Muestra 12' }, { n: 'Encargado del 1140', dir: 'Av. Inventada 1140' }, { n: 'Juan Cruz', dir: 'Calle Ficticia 420' }],
+  clientes: [{ n: 'Beatriz', dir: 'San Martín 1100', nota: 'No sé si es de 1/2 o 3/4' }, { n: 'Encargado del 1140', dir: 'Av. Independencia 1140' }, { n: 'Tomás', dir: 'Gascón 99' }, { n: 'Mirta', dir: 'Rivadavia 12' }, { n: 'Encargado del 1140', dir: 'Av. Independencia 1140' }, { n: 'Juan Cruz', dir: 'Belgrano 420' }],
 };

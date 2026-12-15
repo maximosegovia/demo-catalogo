@@ -4,9 +4,9 @@ window.NEGOCIO = {
   titular: 'Pedí a tu verdulería de siempre', texto: 'Los mismos precios del local. Elegís tu sucursal, armás la bolsa y pasás a buscarla, o te la llevamos.',
   pedido: {
     sucursales: [
-      { id: 'cen', n: 'Centro', dir: 'Calle Ejemplo 1450', hor: 'Lunes a sábado de 8 a 20.30' }, { id: 'pue', n: 'Puerto', dir: 'Av. Muestra 320', hor: 'Lunes a sábado de 8 a 20' },
-      { id: 'con', n: 'Del Parque', dir: 'Calle Prueba 210', hor: 'Todos los días de 8 a 21' }, { id: 'jua', n: 'San Juan', dir: 'Av. Ficticia 2875', hor: 'Lunes a sábado de 8 a 20' },
-      { id: 'mog', n: 'Mogotes', dir: 'Calle Inventada 90', hor: 'Todos los días de 9 a 21' }, { id: 'nor', n: 'Norte', dir: 'Av. Imaginaria 7200', hor: 'Lunes a sábado de 8 a 20' }],
+      { id: 'cen', n: 'Centro', dir: 'San Martín 1450', hor: 'Lunes a sábado de 8 a 20.30' }, { id: 'pue', n: 'Puerto', dir: 'Av. Luro 320', hor: 'Lunes a sábado de 8 a 20' },
+      { id: 'con', n: 'Del Parque', dir: 'Gascón 210', hor: 'Todos los días de 8 a 21' }, { id: 'jua', n: 'San Juan', dir: 'Av. Juan B. Justo 2875', hor: 'Lunes a sábado de 8 a 20' },
+      { id: 'mog', n: 'Mogotes', dir: 'Moreno 90', hor: 'Todos los días de 9 a 21' }, { id: 'nor', n: 'Norte', dir: 'Av. Imaginaria 7200', hor: 'Lunes a sábado de 8 a 20' }],
     entregas: [{ id: 'retiro', n: 'Paso a buscarlo' }, { id: 'envio', n: 'Envío a domicilio', costo: 2500, direccion: true }],
     franjas: ['Hoy de 10 a 13', 'Hoy de 17 a 20', 'Mañana de 10 a 13'], pagos: ['Efectivo', 'Transferencia', 'Débito al recibir'], aviso: 'Lo que va por kilo se pesa al armar la bolsa: el total puede variar un poco.', ejemploNota: 'Bananas no tan maduras',
   },
@@ -26,5 +26,5 @@ window.NEGOCIO = {
     ['lechuga', 'Lechuga', 'Hojas', 'lechuga', '', [['la planta', 1600]]], ['acelga', 'Acelga', 'Hojas', 'atado', '', [['el atado', 1700]]], ['rucula', 'Rúcula', 'Hojas', 'atado', '#4f8a3a', [['el atado', 1300]]], ['verdeo', 'Cebolla de verdeo', 'Hojas', 'atado', '#4d9440', [['el atado', 1200]]],
     ['huevos', 'Huevos color', 'Almacén fresco', 'huevos', '', [['la docena', 4200], ['maple de 30', 9600]]], ['ajo', 'Ajo', 'Almacén fresco', 'ajo', '', [['la cabeza', 700]]],
   ],
-  clientes: [{ n: 'Marta G.', dir: 'Calle Ejemplo 1500, 2.º B' }, { n: 'Lucas P.', dir: 'Av. Muestra 410' }, { n: 'Familia Ríos', dir: 'Calle Prueba 230', nota: 'Tocar timbre dos veces' }, { n: 'Norma', dir: 'Av. Ficticia 2700' }, { n: 'Sofía L.', dir: 'Calle Inventada 120' }, { n: 'Hugo', dir: 'Av. Imaginaria 7100' }, { n: 'Marta G.', dir: 'Calle Ejemplo 1500, 2.º B' }, { n: 'Carla', dir: 'Av. Muestra 80' }, { n: 'Jorge T.', dir: 'Calle Prueba 155' }, { n: 'Lucas P.', dir: 'Av. Muestra 410' }],
+  clientes: [{ n: 'Marta G.', dir: 'San Martín 1500, 2.º B' }, { n: 'Lucas P.', dir: 'Av. Luro 410' }, { n: 'Familia Ríos', dir: 'Gascón 230', nota: 'Tocar timbre dos veces' }, { n: 'Norma', dir: 'Av. Juan B. Justo 2700' }, { n: 'Sofía L.', dir: 'Moreno 120' }, { n: 'Hugo', dir: 'Av. Imaginaria 7100' }, { n: 'Marta G.', dir: 'San Martín 1500, 2.º B' }, { n: 'Carla', dir: 'Av. Luro 80' }, { n: 'Jorge T.', dir: 'Gascón 155' }, { n: 'Lucas P.', dir: 'Av. Luro 410' }],
 };

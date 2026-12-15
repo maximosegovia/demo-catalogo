@@ -11,5 +11,5 @@ window.NEGOCIO = {
     { n: 'Martín C.', auto: 'Sedán japonés 1.8, 2016', pat: 'AA905ZT', km: 133000, serv: 'caja', etapa: 'reparacion', hace: 2, items: [['Cambio de fluido de caja', 132000, true], ['Fluido, 8 litros', 176000, true]], nota: 'Se termina hoy a la tarde.' },
     { n: 'Julia W.', auto: 'Hatch japonés 1.5, 2020', pat: 'AE017CC', km: 52000, serv: 'mant', etapa: 'listo', hace: 1, items: [['Mantenimiento de 50.000 km', 88000, true], ['Filtros y aceite', 97000, true]], nota: 'Próximo control a los 60.000 km.' },
     { n: 'Iván T.', auto: 'Pick-up japonesa 2.8, 2020', pat: 'AD880RS', km: 119000, serv: 'diag', etapa: 'taller', hace: 0, items: [['Diagnóstico con escáner', 46000, true], ['Limpieza de admisión', 94000, true]], nota: 'En revisión: pierde fuerza en subida.' }],
-  datos: ['Calle Muestra 980', 'Solo con turno'],
+  datos: ['Rivadavia 980', 'Solo con turno'],
 };
