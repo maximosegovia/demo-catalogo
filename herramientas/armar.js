@@ -1,3 +1,5 @@
+/* Versión de los archivos: subirla obliga al navegador a bajar los cambios. */
+const V = '2';
 /* Genera el index.html de cada demo a partir de demos.js. Uso: node herramientas/armar.js */
 const fs = require('fs'), path = require('path');
 const raiz = path.join(__dirname, '..');
@@ -18,15 +20,15 @@ for (const d of globalThis.DEMOS) {
 <meta name="description" content="${lang === 'en' ? 'Demo with a fictional business.' : 'Demo con un negocio ficticio.'} ${d.t}">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%2326282c'/%3E%3C/svg%3E">
-${css.map((c) => `<link rel="stylesheet" href="../comun/${c}.css">`).join('\n')}
-<link rel="stylesheet" href="estilo.css">
+${css.map((c) => `<link rel="stylesheet" href="../comun/${c}.css?v=${V}">`).join('\n')}
+<link rel="stylesheet" href="estilo.css?v=${V}">
 </head>
 <body>
 <div id="app"></div>
 <noscript>${lang === 'en' ? 'This demo needs JavaScript.' : 'Esta demo necesita JavaScript.'}</noscript>
-<script src="../comun/base.js"></script>
-${extra.map((c) => `<script src="../comun/${c}.js"></script>\n`).join('')}<script src="datos.js"></script>
-${js.map((c) => `<script src="../comun/${c}.js"></script>\n`).join('')}</body>
+<script src="../comun/base.js?v=${V}"></script>
+${extra.map((c) => `<script src="../comun/${c}.js?v=${V}"></script>\n`).join('')}<script src="datos.js?v=${V}"></script>
+${js.map((c) => `<script src="../comun/${c}.js?v=${V}"></script>\n`).join('')}</body>
 </html>
 `);
 }
